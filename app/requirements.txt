@@ -1,0 +1,7 @@
+streamlit>=1.38
+databricks-sql-connector>=3.4
+databricks-sdk
+openai
+langgraph
+numpy
+httpx
